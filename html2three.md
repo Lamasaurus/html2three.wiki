@@ -18,8 +18,8 @@
 * `startVR()` : Starts VR mode if the browser is VR-capable.
 * `stopVR()` : Stops VR mode.
 * `toggleVR()` : Toggles VR.
-* `inVR()` : Returns true if in VR.
-* `seatedExperience()` : Will enable Turn Assist and turn the view 180°, when enabled like so:
+* `inVR` : Returns true if in VR.
+* `seatedExperience` : Will enable Turn Assist and turn the view 180°, when enabled like so:
 
         HTML2VR.seatedExperience = true;
 
