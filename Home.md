@@ -1,4 +1,4 @@
-#HTML2VR# Main.js
+#HTML2VR
 ###Functions
 * `init()` : Initiates HTML2VR by setting everything up
 * `add()` : Add a DOM element to the VR canvas on a certain position. Can be used like this:
