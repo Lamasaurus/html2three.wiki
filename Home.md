@@ -1,1 +1,53 @@
-Welcome to the html2three wiki!
+#HTML2VR# Main.js
+###Functions
+* `init()` : Initiates HTML2VR by setting everything up
+* `add()` : Add a DOM element to the VR canvas on a certain position. Can be used like this:
+
+        HTML2VR.add("#element1", {azimuth: 120, elevation: 50});
+        HTML2VR.add("#element2",  {azimuth: 180});
+
+* `setStylesheet()` : Sets a certain stylesheet to use in VR.
+
+        HTML2VR.setStylesheet("#custome_VR_stylesheet");
+
+* `setBackground()` : Sets a spherical background image that, by default, turns round. The boolean sets if the background image is symmetric.
+
+        HTML2VR.setBackground("background.jpg");
+        HTML2VR.setBackground("background.jpg", true);
+
+* `startVR()` : Starts VR mode if the browser is VR-capable.
+* `stopVR()` : Stops VR mode.
+* `toggleVR()` : Toggles VR.
+* `inVR` : Returns true if in VR.
+* `seatedExperience` : Will enable Turn Assist and turn the view 180°, when enabled like so:
+
+        HTML2VR.seatedExperience = true;
+
+#CSS
+html2three uses a separate stylesheet when in VR. This separate sheet should be set in the HTML2VR library like this:
+
+    HTMLVR.init();
+    HTMLVR.add("#custome_VR_stylesheet");
+
+The non-VR part of the site could also use this stylesheet in its styling.
+
+###Example:
+    <style>
+        /* This sheet only gets used by the non-VR page. */
+    </style>
+        
+    <style id="vrStyles">
+        /* This sheet gets used by the non-VR page and by the VR side of it if passet to HTMLVR */
+    </style>
+
+If you want to hide certain elements from the non-VR page don't use "display: none" because all objects should take up space to be clickable in VR. Use something like this instead:
+
+    .vrOnly {
+        visibility: hidden; 
+    }
+
+Tag names should be in lower case, so use `h1` instead of `H1` to identify a h1 header.
+
+Id selectors can't be rendered in Firefox, so try to use unique class names in stead of an unique id.
+
+You can set "debugTextures" in DebugOverlay.js to debug.
