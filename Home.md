@@ -37,7 +37,8 @@ The non-VR part of the site could also use this stylesheet in its styling.
     </style>
         
     <style id="vrStyles">
-        /* This sheet gets used by the non-VR page and by the VR side of it if passet to HTMLVR */
+        /* This sheet gets used by the non-VR page 
+           and by the VR side of it if passet to HTMLVR */
     </style>
 
 If you want to hide certain elements from the non-VR page don't use "display: none" because all objects should take up space to be clickable in VR. Use something like this instead:
