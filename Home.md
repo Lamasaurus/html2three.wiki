@@ -36,7 +36,7 @@ The non-VR part of the site could also use this stylesheet in its styling.
         /* This sheet only gets used by the non-VR page. */
     </style>
         
-    <style id="vrStyles">
+    <style id="custome_VR_stylesheet">
         /* This sheet gets used by the non-VR page 
            and by the VR side of it if passet to HTMLVR */
     </style>
