@@ -3,17 +3,17 @@
 * `init()` : Initiates HTML2VR by setting everything up
 * `add()` : Add a DOM element to the VR canvas on a certain position. Can be used like this:
 
-        HTML2VR.add("#element1", {azimuth: 120, elevation: 50});
-        HTML2VR.add("#element2",  {azimuth: 180});
+        `HTML2VR.add("#element1", {azimuth: 120, elevation: 50});
+        HTML2VR.add("#element2",  {azimuth: 180});`
 
 * `setStylesheet()` : Sets a certain stylesheet to use in VR.
 
-        HTML2VR.setStylesheet("#custome_VR_stylesheet");
+        `HTML2VR.setStylesheet("#custome_VR_stylesheet");`
 
 * `setBackground()` : Sets a spherical background image that, by default, turns round. The boolean sets if the background image is symmetric.
 
-        HTML2VR.setBackground("background.jpg");
-        HTML2VR.setBackground("background.jpg", true);
+        `HTML2VR.setBackground("background.jpg");
+        HTML2VR.setBackground("background.jpg", true);`
 
 * `startVR()` : Starts VR mode if the browser is VR-capable.
 * `stopVR()` : Stops VR mode.
@@ -21,10 +21,11 @@
 * `inVR` : Returns true if in VR.
 * `seatedExperience` : Will enable Turn Assist and turn the view 180°, when enabled like so:
 
-        HTML2VR.seatedExperience = true;
+        `HTML2VR.seatedExperience = true;`
 
 * `setNonVrStylesheetForVr()`: Set a stylesheet that will only be used in VR. This is handy if you want to hide elements from the non-VR page. You could use it like this:
 
+    ```html
     <style>
         .vrOnly{
             visibility: hidden;
@@ -46,6 +47,7 @@
         HTML2VR.init();
         HTML2VR.setNonVrStylesheetForVr("onlyInVR");
     </scrpit>
+    ```
 
     This way the elements with the onlyInVR class will take no place in the original non-VR page, but will be clickable in VR. The HTMLVR object will automatically toggle the nonVrStylesheetForVr on and off.
 
