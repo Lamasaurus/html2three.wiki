@@ -1,6 +1,6 @@
 #HTML2VR
 ###Functions
-* `init()` : Initiates HTML2VR by setting everything up
+* `init()` : Initiates HTML2VR by setting everything up.
 * `add()` : Add a DOM element to the VR canvas on a certain position. Can be used like this:
 
         `HTML2VR.add("#element1", {azimuth: 120, elevation: 50});
@@ -23,7 +23,7 @@
 
         `HTML2VR.seatedExperience = true;`
 
-* `setNonVrStylesheetForVr()`: Set a stylesheet that will only be used in VR. This is handy if you want to hide elements from the non-VR page. You pass the id of the surrounding style tag. You could use it like this:
+* `setVrOnlyStylesheet()`: Set a stylesheet that will only be used in VR. This is handy if you want to hide elements from the non-VR page. You pass the id of the surrounding style tag. You could use it like this:
 
     ```html
     <style>
@@ -49,7 +49,7 @@
     </scrpit>
     ```
 
-    This way the elements with the `onlyInVR` class will take no place in the original non-VR page, but will be clickable in VR. The HTMLVR object will automatically toggle the nonVrStylesheetForVr stylesheet on and off.
+    This way the elements with the `onlyInVR` class will take no place in the original non-VR page, but will be clickable in VR. The HTMLVR object will automatically toggle the vrOnlyStylesheet stylesheet on and off.
 
 #CSS
 html2three uses a separate stylesheet when in VR. This separate sheet should be set in the HTML2VR library like this:
@@ -69,7 +69,7 @@ The non-VR part of the site could also use this stylesheet in its styling.
            and by the VR side of it if passet to HTMLVR */
     </style>
 
-Every element you want to use and click on should have a size and must not be behind any other element. So don't use "display: none" because all objects should take up space to be clickable in VR. Use something like this instead, or check `setNonVrStylesheetForVr()` out:
+Every element you want to use and click on should have a size and must not be behind any other element. So don't use "display: none" because all objects should take up space to be clickable in VR. Use something like this instead, or check `setVrOnlyStylesheet()` out:
 
     .vrOnly {
         visibility: hidden;
