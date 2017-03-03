@@ -69,7 +69,7 @@ The non-VR part of the site could also use this stylesheet in its styling.
            and by the VR side of it if passet to HTMLVR */
     </style>
 
-If you want to hide certain elements from the non-VR page don't use "display: none" because all objects should take up space to be clickable in VR. Use something like this instead:
+Every element you want to use and click on should have a size and must not be behind any other element. So don't use "display: none" because all objects should take up space to be clickable in VR. Use something like this instead, or check `setNonVrStylesheetForVr()` out:
 
     .vrOnly {
         visibility: hidden;
