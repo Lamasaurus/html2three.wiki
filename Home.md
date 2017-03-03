@@ -39,9 +39,9 @@
             position: static;
         }
     </style>
-    .
-    .
-    .
+    
+    <!-- Web content and stuff -->
+    
     <script>
         HTML2VR.init();
         HTML2VR.setNonVrStylesheetForVr("onlyInVR");
