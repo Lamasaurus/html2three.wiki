@@ -69,11 +69,13 @@ The non-VR part of the page could also use this stylesheet in its styling.
            and by the VR side of it if passet to HTMLVR */
     </style>
 
-Every element you want to use and click on should have a size and must not be behind any other element. So don't use "display: none" because all objects should take up space to be clickable in VR. Use something like this instead, or check `setVrOnlyStylesheet()` out:
+Every element you want to use and click on should have a size and must not be behind any other element. So don't use "display: none" because all objects should take up space to be clickable in VR. Use something like this instead:
 
     .vrOnly {
         visibility: hidden;
     }
+
+This will stretch the page with empty space, so see `setVrOnlyStylesheet()` for a better approach.
 
 Tag names should be in lower case, so use `h1` instead of `H1` to identify a h1 header.
 
