@@ -23,7 +23,7 @@
 
         `HTML2VR.seatedExperience = true;`
 
-* `setVrOnlyStylesheet()`: Set a stylesheet that will only be used in VR. This is handy if you want to hide elements from the non-VR page. You pass the id of the surrounding style tag. You could use it like this:
+* `setVrOnlyStylesheet()`: Set a stylesheet that will only be used when in VR-mode on the non-VR page, so don't expect to see a difference in VR-mode. This is handy if you want to hide elements from the non-VR page. You pass the id of the surrounding style tag. You could use it like this:
 
     ```html
     <style>
@@ -55,9 +55,9 @@
 html2three uses a separate stylesheet when in VR. This separate sheet should be set in the HTML2VR library like this:
 
     HTMLVR.init();
-    HTMLVR.add("#custome_VR_stylesheet");
+    HTMLVR.setStylesheet("#custome_VR_stylesheet");
 
-The non-VR part of the site could also use this stylesheet in its styling.
+The non-VR part of the page could also use this stylesheet in its styling.
 
 ###Example:
     <style>
