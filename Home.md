@@ -23,7 +23,7 @@
 
         `HTML2VR.seatedExperience = true;`
 
-* `setNonVrStylesheetForVr()`: Set a stylesheet that will only be used in VR. This is handy if you want to hide elements from the non-VR page. You could use it like this:
+* `setNonVrStylesheetForVr()`: Set a stylesheet that will only be used in VR. This is handy if you want to hide elements from the non-VR page. You pass the id of the surrounding style tag. You could use it like this:
 
     ```html
     <style>
@@ -49,7 +49,7 @@
     </scrpit>
     ```
 
-    This way the elements with the onlyInVR class will take no place in the original non-VR page, but will be clickable in VR. The HTMLVR object will automatically toggle the nonVrStylesheetForVr on and off.
+    This way the elements with the `onlyInVR` class will take no place in the original non-VR page, but will be clickable in VR. The HTMLVR object will automatically toggle the nonVrStylesheetForVr stylesheet on and off.
 
 #CSS
 html2three uses a separate stylesheet when in VR. This separate sheet should be set in the HTML2VR library like this:
