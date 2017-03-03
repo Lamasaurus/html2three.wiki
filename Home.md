@@ -44,8 +44,13 @@ The non-VR part of the site could also use this stylesheet in its styling.
 If you want to hide certain elements from the non-VR page don't use "display: none" because all objects should take up space to be clickable in VR. Use something like this instead:
 
     .vrOnly {
-        visibility: hidden; 
+        visibility: hidden;
+        position: absolute;
+        top:0;
+        z-index: -1;
     }
+
+This will hide the element behind the original page in the top left corner without stretching the page with empty space.
 
 Tag names should be in lower case, so use `h1` instead of `H1` to identify a h1 header.
 
