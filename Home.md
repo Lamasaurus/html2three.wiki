@@ -3,17 +3,17 @@
 * `init()` : Initiates HTML2VR by setting everything up.
 * `add()` : Add a DOM element to the VR canvas on a certain position. Can be used like this:
 
-        `HTML2VR.add("#element1", {azimuth: 120, elevation: 50});
-        HTML2VR.add("#element2",  {azimuth: 180});`
+        HTML2VR.add("#element1", {azimuth: 120, elevation: 50});
+        HTML2VR.add("#element2",  {azimuth: 180});
 
 * `setStylesheet()` : Sets a certain stylesheet to use in VR.
 
-        `HTML2VR.setStylesheet("#custome_VR_stylesheet");`
+        HTML2VR.setStylesheet("#custome_VR_stylesheet");
 
 * `setBackground()` : Sets a spherical background image that, by default, turns round. The boolean sets if the background image is symmetric.
 
-        `HTML2VR.setBackground("background.jpg");
-        HTML2VR.setBackground("background.jpg", true);`
+        HTML2VR.setBackground("background.jpg");
+        HTML2VR.setBackground("background.jpg", true);
 
 * `startVR()` : Starts VR mode if the browser is VR-capable.
 * `stopVR()` : Stops VR mode.
@@ -21,7 +21,7 @@
 * `inVR` : Returns true if in VR.
 * `seatedExperience` : Will enable Turn Assist and turn the view 180°, when enabled like so:
 
-        `HTML2VR.seatedExperience = true;`
+        HTML2VR.seatedExperience = true;
 
 * `setVrOnlyStylesheet()`: Set a stylesheet that will only be used when in VR-mode on the non-VR page, so don't expect to see a difference in VR-mode. This is handy if you want to hide elements from the non-VR page. You pass the id of the surrounding style tag. You could use it like this:
 
