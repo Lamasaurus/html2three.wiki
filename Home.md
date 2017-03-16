@@ -51,7 +51,7 @@
 
     This way the elements with the `onlyInVR` class will take no place in the original non-VR page, but will be clickable in VR. The HTMLVR object will automatically toggle the vrOnlyStylesheet stylesheet on and off.
 
-* `setAnimationFrameRate()`: Set the frame rate for animations in VR.
+* `setAnimationFrameRate()`: Set the frame rate for animations in VR. This is 15 by default.
 
 # CSS
 html2three uses a separate stylesheet when in VR. This separate sheet should be set in the HTML2VR library like this:
