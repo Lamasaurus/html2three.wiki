@@ -1,5 +1,5 @@
-#HTML2VR
-###Functions
+# HTML2VR
+### Functions
 * `init()` : Initiates HTML2VR by setting everything up.
 * `add()` : Add a DOM element to the VR canvas on a certain position. Can be used like this:
 
@@ -53,7 +53,7 @@
 
 * `setAnimationFrameRate()`: Set the frame rate for animations in VR.
 
-#CSS
+# CSS
 html2three uses a separate stylesheet when in VR. This separate sheet should be set in the HTML2VR library like this:
 
     HTMLVR.init();
@@ -61,7 +61,7 @@ html2three uses a separate stylesheet when in VR. This separate sheet should be 
 
 The non-VR part of the page could also use this stylesheet in its styling.
 
-###Example:
+### Example:
     <style>
         /* This sheet only gets used by the non-VR page. */
     </style>
